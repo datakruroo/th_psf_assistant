@@ -1,3 +1,6 @@
+
+<img width="300" height="115" alt="491360994-e00d7606-b3f4-48fe-9943-fd2fe2050dcb" src="https://github.com/user-attachments/assets/648ae792-9e66-47d7-b4b8-43906bcef5c6" />
+
 # PSF Assistant
 
 ระบบช่วยร่างเอกสาร Thailand Professional Standard Framework (Thailand-PSF) ด้วย Hermes Agent สำหรับใช้งานบนเครื่องกลางของภาควิชา รองรับ workflow เดิม ได้แก่ intake, mapping กับกรอบ THPSF, reflective writing, revision loop และ export เป็น DOCX/PDF
